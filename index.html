@@ -20,16 +20,17 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="skip" href="#games">Skip to games</a>
+<a class="skip" href="#about">Skip to content</a>
 
 <header id="top-bar">
   <a class="brand" href="#home">Krish Makvana</a>
   <button id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav" aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
     <a href="#games">Games</a>
     <a href="#projects">Projects</a>
-    <a href="#experience">Experience</a>
-    <a href="#about">About</a>
+    <a href="#education">Education</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
@@ -46,6 +47,49 @@
       <button class="btn ghost" id="drive">Drive the taxi</button>
     </div>
     <p id="hud" role="status">The taxi is driving itself. Want a go?</p>
+  </div>
+</section>
+
+<section id="about" class="band light about" aria-labelledby="about-h">
+  <div>
+    <h2 id="about-h">About me</h2>
+    <p class="big">I'm a Unity Developer at CubestaX in Jaipur. I care about how a game feels in the hand: tight controls, clear UI and a steady frame rate on everyday phones.</p>
+    <p>Most of my work is gameplay mechanics, UI and animation, performance optimization and connecting games to REST APIs. I have built endless runners, card games and WebGL games, and I like keeping the code behind them clean and easy to grow.</p>
+    <div class="actions"><a class="btn dark" href="Krish_Makvana_Resume.pdf" download>Download resume</a></div>
+  </div>
+  <dl>
+    <div><dt>Languages</dt><dd>C#, C++, Python</dd></div>
+    <div><dt>Engine</dt><dd>Unity 2D and 3D, WebGL</dd></div>
+    <div><dt>Gameplay</dt><dd>Mechanics, UI/UX, DOTween animation</dd></div>
+    <div><dt>Online</dt><dd>REST API integration, multiplayer state sync</dd></div>
+    <div><dt>Tools</dt><dd>GitHub, Visual Studio</dd></div>
+  </dl>
+</section>
+
+<section id="experience" class="band light experience" aria-labelledby="exp-h">
+  <h2 id="exp-h">Experience</h2>
+  <div class="rows">
+    <article>
+      <div class="when"><strong>Mar 2026 to present</strong><span>Jaipur, Rajasthan, India</span></div>
+      <div>
+        <h3>Unity Developer</h3>
+        <p class="org">CubestaX</p>
+        <p class="kind">Full-time, on-site</p>
+      </div>
+    </article>
+    <article>
+      <div class="when"><strong>Jun 2025 to Feb 2026</strong><span>Bhubaneswar, Odisha, India</span></div>
+      <div>
+        <h3>Unity Game Developer Intern</h3>
+        <p class="org">Sherlock Studio</p>
+        <p class="kind">Internship, remote</p>
+        <ul>
+          <li>Built a full 29 card game in Unity and C#, with turn-based logic, bidding rules, trump selection and score calculation.</li>
+          <li>Integrated backend REST APIs for real-time multiplayer communication and game state sync.</li>
+          <li>Made gameplay and UI more responsive through optimized animations and state management.</li>
+        </ul>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -167,21 +211,9 @@
   </div>
 </section>
 
-<section id="experience" class="band light" aria-labelledby="exp-h">
-  <h2 id="exp-h">Experience and education</h2>
+<section id="education" class="band light" aria-labelledby="edu-h">
+  <h2 id="edu-h">Education and certificates</h2>
   <div class="rows">
-    <article>
-      <div class="when"><strong>July 2025 to present</strong><span>Remote, Odisha, India</span></div>
-      <div>
-        <h3>Unity Game Developer Intern</h3>
-        <p class="org">Sherlock Studio Pvt. Ltd.</p>
-        <ul>
-          <li>Built a full 29 card game in Unity and C#, with turn-based logic, bidding rules, trump selection and score calculation.</li>
-          <li>Integrated backend REST APIs for real-time multiplayer communication and game state sync.</li>
-          <li>Made gameplay and UI more responsive through optimized animations and state management.</li>
-        </ul>
-      </div>
-    </article>
     <article>
       <div class="when"><strong>Oct 2022 to present</strong><span>Jaipur, Rajasthan</span></div>
       <div>
@@ -199,22 +231,6 @@
       </div>
     </article>
   </div>
-</section>
-
-<section id="about" class="band light about" aria-labelledby="about-h">
-  <div>
-    <h2 id="about-h">About me</h2>
-    <p class="big">I'm a Unity developer and computer science student from Jaipur. I care about how a game feels in the hand: tight controls, clear UI and a steady frame rate on everyday phones.</p>
-    <p>Most of my work is gameplay mechanics, UI and animation, performance optimization and connecting games to REST APIs. I have built endless runners, card games and WebGL games, and I like keeping the code behind them clean and easy to grow.</p>
-    <div class="actions"><a class="btn dark" href="Krish_Makvana_Resume.pdf" download>Download resume</a></div>
-  </div>
-  <dl>
-    <div><dt>Languages</dt><dd>C#, C++, Python</dd></div>
-    <div><dt>Engine</dt><dd>Unity 2D and 3D, WebGL</dd></div>
-    <div><dt>Gameplay</dt><dd>Mechanics, UI/UX, DOTween animation</dd></div>
-    <div><dt>Online</dt><dd>REST API integration, multiplayer state sync</dd></div>
-    <div><dt>Tools</dt><dd>GitHub, Visual Studio</dd></div>
-  </dl>
 </section>
 
 <section id="contact" class="band contact" aria-labelledby="contact-h">
