@@ -67,15 +67,6 @@ li{margin-top:6px}li::marker{color:var(--taxi)}
 .wide button:first-child{grid-column:1/-1}
 @media(min-width:861px){.orbit .copy{order:2}.orbit{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
 
-/* projects */
-.projects{background:var(--plum)}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,40px);margin-top:36px}
-.grid svg{border-radius:16px;width:100%}
-.grid h3{font-size:25px;margin-top:20px}
-.grid .tags{color:var(--taxi);font-weight:500;font-size:15px;margin:6px 0 10px}
-.grid p:not(.tags){color:#e9e0f8}
-.more{display:inline-block;margin-top:8px;padding:10px 0;font-weight:700;text-underline-offset:5px;text-decoration-color:var(--taxi);text-decoration-thickness:3px}
-
 /* experience, about */
 .light{background:#f3edff;color:var(--ink)}
 .light :focus-visible{outline-color:var(--red)}
@@ -113,7 +104,6 @@ dialog img{max-width:94vw;max-height:84vh;width:auto;border-radius:14px}
   nav.open{display:flex}nav a{padding:14px 0;border-bottom:1px solid #ffffff24}
   .hero{align-items:flex-start;padding-top:96px;min-height:640px}
   .game,.about,.contact,.rows article{grid-template-columns:minmax(0,1fr)}
-  .grid{grid-template-columns:minmax(0,1fr);max-width:520px}
 }
 @media(max-width:600px){
   .tall{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding:0 20px 20px}
