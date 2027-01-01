@@ -36,16 +36,20 @@
 
 <main>
 <section id="home" class="hero">
-  <canvas id="road" aria-hidden="true"></canvas>
   <div class="hero-text">
     <h1>I'm Krish Makvana</h1>
     <p class="role">Unity Game Developer</p>
     <p class="lead">I build Android and WebGL games in Unity and C#, from card games to endless runners.</p>
     <div class="actions">
       <a class="btn primary" href="#games">See my games</a>
-      <button class="btn ghost" id="drive">Drive the taxi</button>
+      <a class="btn ghost" href="#contact">Contact me</a>
     </div>
-    <p id="hud" role="status">The taxi is driving itself. Want a go?</p>
+    <p class="live">3 games live on Google Play</p>
+  </div>
+  <div class="showcase">
+    <a class="phone-art p-jelly" href="#jelly-shifter" aria-label="Jelly Shifter: see details"><img src="img/jelly-1.jpg" width="525" height="1138" alt=""></a>
+    <a class="phone-art p-zig" href="#crazy-zig-zag" aria-label="Crazy Zig Zag: see details"><img src="img/zig-1.jpg" width="640" height="1138" alt="" fetchpriority="high"></a>
+    <a class="phone-art p-orbit" href="#orbit-rush" aria-label="Orbit Rush Vol. 2: see details"><img src="img/orbit-3.jpg" width="1200" height="675" alt=""></a>
   </div>
 </section>
 
@@ -103,7 +107,7 @@
     <p>Three games you can install from Google Play today.</p>
   </div>
 
-  <article class="band game zig">
+  <article id="crazy-zig-zag" class="band game zig">
     <div class="copy">
       <img class="icon" src="img/zig-icon.webp" width="88" height="88" alt="">
       <h3>Crazy Zig Zag</h3>
@@ -127,7 +131,7 @@
     </div>
   </article>
 
-  <article class="band game orbit">
+  <article id="orbit-rush" class="band game orbit">
     <div class="copy">
       <img class="icon" src="img/orbit-icon.webp" width="88" height="88" alt="">
       <h3>Orbit Rush Vol. 2</h3>
@@ -149,7 +153,7 @@
     </div>
   </article>
 
-  <article class="band game jelly">
+  <article id="jelly-shifter" class="band game jelly">
     <div class="copy">
       <img class="icon" src="img/jelly-icon.webp" width="88" height="88" alt="">
       <h3>Jelly Shifter: Endless Runner</h3>
