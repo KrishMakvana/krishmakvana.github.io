@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Krish Makvana | Unity Game Developer</title>
+<meta name="description" content="Krish Makvana is a Unity game developer from Jaipur, India, building Android and WebGL games in C#. Play Crazy Zig Zag, Orbit Rush Vol. 2 and Jelly Shifter.">
+<meta name="author" content="Krish Makvana">
+<meta name="theme-color" content="#241046">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Krish Makvana | Unity Game Developer">
+<meta property="og:description" content="Android and WebGL games made with Unity and C#.">
+<meta property="og:url" content="https://krishmakvana.github.io/">
+<meta property="og:image" content="https://krishmakvana.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#games">Skip to games</a>
+
+<header id="top-bar">
+  <a class="brand" href="#home">Krish Makvana</a>
+  <button id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#games">Games</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <canvas id="road" aria-hidden="true"></canvas>
+  <div class="hero-text">
+    <h1>I'm Krish Makvana</h1>
+    <p class="role">Unity Game Developer</p>
+    <p class="lead">I build Android and WebGL games in Unity and C#, from card games to endless runners.</p>
+    <div class="actions">
+      <a class="btn primary" href="#games">See my games</a>
+      <button class="btn ghost" id="drive">Drive the taxi</button>
+    </div>
+    <p id="hud" role="status">The taxi is driving itself. Want a go?</p>
+  </div>
+</section>
+
+<section id="games" class="games" aria-labelledby="games-h">
+  <div class="band games-head">
+    <h2 id="games-h">Published games</h2>
+    <p>Three games you can install from Google Play today.</p>
+  </div>
+
+  <article class="band game zig">
+    <div class="copy">
+      <img class="icon" src="img/zig-icon.webp" width="88" height="88" alt="">
+      <h3>Crazy Zig Zag</h3>
+      <p class="tags">Unity 3D, C#, Android</p>
+      <p>A one-tap 3D driving game. The car drives itself, and you tap to turn before the road runs out.</p>
+      <ul>
+        <li>Endless mode with rising speed, plus 50 levels on a map</li>
+        <li>6 worlds with changing weather, and 14 cars to unlock</li>
+        <li>Daily missions, rewards, a leaderboard and cloud save</li>
+      </ul>
+      <div class="actions">
+        <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.RBGames.CrazyZigZag" target="_blank" rel="noopener">Get it on Google Play</a>
+        <a class="btn ghost" href="https://www.youtube.com/watch?v=1g3pdZlKeHg" target="_blank" rel="noopener">Watch trailer</a>
+        <a class="btn ghost" href="https://github.com/KrishMakvana/ZigZag" target="_blank" rel="noopener">Source</a>
+      </div>
+    </div>
+    <div class="shots tall">
+      <button><img src="img/zig-1.jpg" width="640" height="1138" alt="Crazy Zig Zag title art: a yellow taxi on a zigzag road over the sea"></button>
+      <button><img loading="lazy" src="img/zig-3.jpg" width="640" height="1138" alt="The six worlds: valley, ocean, snow, night city, volcano and canyon"></button>
+      <button><img loading="lazy" src="img/zig-5.jpg" width="640" height="1138" alt="The garage, with 14 cars to unlock"></button>
+    </div>
+  </article>
+
+  <article class="band game orbit">
+    <div class="copy">
+      <img class="icon" src="img/orbit-icon.webp" width="88" height="88" alt="">
+      <h3>Orbit Rush Vol. 2</h3>
+      <p class="tags">Space arcade, Android</p>
+      <p>Fly a rocket through space, dodge incoming missiles, and collect stars and alien eggs.</p>
+      <ul>
+        <li>Nine power-ups, including shield, magnet, flare and smoke</li>
+        <li>Upgrades that change each power-up's duration and range</li>
+        <li>An in-game store with rockets and special crates</li>
+      </ul>
+      <div class="actions">
+        <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.RBGames.OrbitRush2_0" target="_blank" rel="noopener">Get it on Google Play</a>
+      </div>
+    </div>
+    <div class="shots wide">
+      <button><img loading="lazy" src="img/orbit-3.jpg" width="1200" height="675" alt="Orbit Rush home screen with the rocket ready to launch"></button>
+      <button><img loading="lazy" src="img/orbit-1.jpg" width="1200" height="675" alt="The power-up store"></button>
+      <button><img loading="lazy" src="img/orbit-6.jpg" width="1200" height="675" alt="Gameplay: steering the rocket away from missiles"></button>
+    </div>
+  </article>
+
+  <article class="band game jelly">
+    <div class="copy">
+      <img class="icon" src="img/jelly-icon.webp" width="88" height="88" alt="">
+      <h3>Jelly Shifter: Endless Runner</h3>
+      <p class="tags">Endless runner, Android</p>
+      <p>Stretch and squash a jelly cube so it fits through every gate. It keeps getting harder the longer you last.</p>
+      <ul>
+        <li>Shape-shifting as the core mechanic</li>
+        <li>Difficulty that ramps up through the run</li>
+        <li>Unlockable jelly skins and best-score chasing</li>
+      </ul>
+      <div class="actions">
+        <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.RBGames.JellyShapeShifter" target="_blank" rel="noopener">Get it on Google Play</a>
+      </div>
+    </div>
+    <div class="shots tall">
+      <button><img loading="lazy" src="img/jelly-1.jpg" width="525" height="1138" alt="Jelly Shifter title art: a purple jelly cube heading for a gate"></button>
+      <button><img loading="lazy" src="img/jelly-4.jpg" width="525" height="1138" alt="Gameplay: a red jelly cube on the track"></button>
+      <button><img loading="lazy" src="img/jelly-3.jpg" width="525" height="1138" alt="The skins screen with nine jelly colours"></button>
+    </div>
+  </article>
+</section>
+
+<section id="projects" class="band projects" aria-labelledby="projects-h">
+  <h2 id="projects-h">More projects</h2>
+  <div class="grid">
+    <article>
+      <svg viewBox="0 0 400 240" role="img" aria-label="A hand of four playing cards on a green table">
+        <rect width="400" height="240" fill="#0f6b4a"/><ellipse cx="200" cy="270" rx="250" ry="150" fill="#138058"/>
+        <g font-family="Rubik,sans-serif" font-weight="800" font-size="30">
+          <g transform="rotate(-24 200 330)"><rect x="155" y="52" width="92" height="132" rx="10" fill="#dfe3ee"/><text x="165" y="86" fill="#1d1535">10</text><path d="M201 104c-14 18-26 22-26 36 0 12 15 15 22 6l-5 14h18l-5-14c7 9 22 6 22-6 0-14-12-18-26-36z" fill="#1d1535"/></g>
+          <g transform="rotate(-8 200 330)"><rect x="155" y="52" width="92" height="132" rx="10" fill="#eef0f7"/><text x="165" y="86" fill="#d7263d">A</text><path d="M201 104l25 32-25 32-25-32z" fill="#d7263d"/></g>
+          <g transform="rotate(8 200 330)"><rect x="155" y="52" width="92" height="132" rx="10" fill="#f7f8fc"/><text x="165" y="86" fill="#1d1535">9</text><g fill="#1d1535"><circle cx="201" cy="120" r="13"/><circle cx="187" cy="141" r="13"/><circle cx="215" cy="141" r="13"/><path d="M198 136h6l6 30h-18z"/></g></g>
+          <g transform="rotate(24 200 330)"><rect x="155" y="52" width="92" height="132" rx="10" fill="#fff"/><text x="165" y="86" fill="#d7263d">J</text><path d="M201 168c-40-30-30-58-14-58 8 0 12 6 14 11 2-5 6-11 14-11 16 0 26 28-14 58z" fill="#d7263d"/></g>
+        </g>
+      </svg>
+      <h3>Adda 29 Card Game</h3>
+      <p class="tags">Unity 2D, C#, DOTween, REST APIs, Android</p>
+      <p>The classic 29 card game with matchmaking, turn handling, scoring, sound and a responsive UI. Backend REST APIs keep multiplayer game state in sync.</p>
+    </article>
+    <article>
+      <svg viewBox="0 0 400 240" role="img" aria-label="Wooden crates and a bomb flying through the air">
+        <rect width="400" height="240" fill="#3aa0e8"/><path d="M0 200q100-40 200-10t200-14v64H0z" fill="#2a7fc4"/>
+        <g transform="translate(110 130) rotate(-14)"><rect x="-52" y="-52" width="104" height="104" rx="6" fill="#c98237"/><path d="M-52 52L52-52V46a6 6 0 0 1-6 6z" fill="#a86624"/><g fill="none" stroke="#7a4514" stroke-width="10"><rect x="-47" y="-47" width="94" height="94" rx="4"/><path d="M-44-44L44 44"/></g></g>
+        <g transform="translate(300 84) rotate(18)"><rect x="-36" y="-36" width="72" height="72" rx="5" fill="#e0a050"/><path d="M-36 36L36-36V31a5 5 0 0 1-5 5z" fill="#c98237"/><g fill="none" stroke="#7a4514" stroke-width="8"><rect x="-32" y="-32" width="64" height="64" rx="3"/><path d="M-30-30L30 30"/></g></g>
+        <g transform="translate(232 168)"><path d="M14-34q10-22 30-16" fill="none" stroke="#f3e6c8" stroke-width="5"/><circle r="36" fill="#231a38"/><path d="M-26 25A36 36 0 0 0 26-25 44 44 0 0 1-26 25z" fill="#120c20"/><ellipse cx="-13" cy="-14" rx="9" ry="6" fill="#6d5f96" transform="rotate(-40 -13 -14)"/><path d="M46-62l4 9 10-1-7 7 5 9-10-4-7 7 0-10-9-5 10-2z" fill="#ffc21a"/></g>
+      </svg>
+      <h3>Clicky Crates</h3>
+      <p class="tags">Unity 3D, WebGL</p>
+      <p>A browser game where objects fly up and you click the good ones and avoid the bad. Difficulty levels, sound effects, a main menu and game-over states.</p>
+      <a class="more" href="https://github.com/KrishMakvana/Clicky-Crates" target="_blank" rel="noopener">View on GitHub</a>
+    </article>
+    <article>
+      <svg viewBox="0 0 400 240" role="img" aria-label="Two toy tanks facing each other in the desert">
+        <rect width="400" height="240" fill="#f2b267"/><path d="M0 120q90-50 190-16t210-26v162H0z" fill="#e39a4a"/><path d="M0 176q130-24 400 0v64H0z" fill="#c97b33"/>
+        <g id="tk"><ellipse cx="102" cy="200" rx="74" ry="9" fill="#9b5a20"/><rect x="36" y="160" width="130" height="38" rx="19" fill="#2b2340"/><g fill="#584c78"><circle cx="56" cy="179" r="10"/><circle cx="84" cy="179" r="10"/><circle cx="112" cy="179" r="10"/><circle cx="146" cy="179" r="10"/></g><path d="M34 162l12-26h108l16 26z" fill="#2f6fde"/><path d="M34 162l5-11h126l5 11z" fill="#2354b0"/><path d="M118 112l74-14 2 11-74 15z" fill="#2354b0"/><rect x="68" y="104" width="62" height="34" rx="12" fill="#4a88f2"/></g>
+        <g transform="translate(400 0) scale(-1 1)"><ellipse cx="102" cy="200" rx="74" ry="9" fill="#9b5a20"/><rect x="36" y="160" width="130" height="38" rx="19" fill="#2b2340"/><g fill="#584c78"><circle cx="56" cy="179" r="10"/><circle cx="84" cy="179" r="10"/><circle cx="112" cy="179" r="10"/><circle cx="146" cy="179" r="10"/></g><path d="M34 162l12-26h108l16 26z" fill="#d93a3a"/><path d="M34 162l5-11h126l5 11z" fill="#a82525"/><path d="M118 112l64-26 4 10-64 27z" fill="#a82525"/><rect x="68" y="104" width="62" height="34" rx="12" fill="#ee5a52"/></g>
+      </svg>
+      <h3>Tanks!</h3>
+      <p class="tags">Unity 3D, C#</p>
+      <p>A two-player 3D battle prototype, built while following Unity Learn. The focus is on core multiplayer mechanics, responsive controls, and visual and audio feedback.</p>
+      <a class="more" href="https://github.com/KrishMakvana/Tank-" target="_blank" rel="noopener">View on GitHub</a>
+    </article>
+  </div>
+</section>
+
+<section id="experience" class="band light" aria-labelledby="exp-h">
+  <h2 id="exp-h">Experience and education</h2>
+  <div class="rows">
+    <article>
+      <div class="when"><strong>July 2025 to present</strong><span>Remote, Odisha, India</span></div>
+      <div>
+        <h3>Unity Game Developer Intern</h3>
+        <p class="org">Sherlock Studio Pvt. Ltd.</p>
+        <ul>
+          <li>Built a full 29 card game in Unity and C#, with turn-based logic, bidding rules, trump selection and score calculation.</li>
+          <li>Integrated backend REST APIs for real-time multiplayer communication and game state sync.</li>
+          <li>Made gameplay and UI more responsive through optimized animations and state management.</li>
+        </ul>
+      </div>
+    </article>
+    <article>
+      <div class="when"><strong>Oct 2022 to present</strong><span>Jaipur, Rajasthan</span></div>
+      <div>
+        <h3>B.Tech in Computer Science and Engineering</h3>
+        <p class="org">Arya College of Engineering</p>
+      </div>
+    </article>
+    <article>
+      <div class="when"><strong>Certificates</strong></div>
+      <div>
+        <h3>Unity Game Developer Internship</h3>
+        <p class="org">Sherlock Studio Pvt. Ltd., September 2025</p>
+        <h3 class="second">Hack It Sapien Hackathon</h3>
+        <p class="org">Certificate of Appreciation</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="about" class="band light about" aria-labelledby="about-h">
+  <div>
+    <h2 id="about-h">About me</h2>
+    <p class="big">I'm a Unity developer and computer science student from Jaipur. I care about how a game feels in the hand: tight controls, clear UI and a steady frame rate on everyday phones.</p>
+    <p>Most of my work is gameplay mechanics, UI and animation, performance optimization and connecting games to REST APIs. I have built endless runners, card games and WebGL games, and I like keeping the code behind them clean and easy to grow.</p>
+  </div>
+  <dl>
+    <div><dt>Languages</dt><dd>C#, C++, Python</dd></div>
+    <div><dt>Engine</dt><dd>Unity 2D and 3D, WebGL</dd></div>
+    <div><dt>Gameplay</dt><dd>Mechanics, UI/UX, DOTween animation</dd></div>
+    <div><dt>Online</dt><dd>REST API integration, multiplayer state sync</dd></div>
+    <div><dt>Tools</dt><dd>GitHub, Visual Studio</dd></div>
+  </dl>
+</section>
+
+<section id="contact" class="band contact" aria-labelledby="contact-h">
+  <div>
+    <h2 id="contact-h">Let's make a game</h2>
+    <p>Hiring, collaborating, or just found a bug in one of my games? Send me an email.</p>
+  </div>
+  <div class="reach">
+    <a class="mail" href="mailto:krishmakvana2354@gmail.com">krishmakvana2354@gmail.com</a>
+    <div class="actions">
+      <button class="btn dark" id="copy">Copy email</button>
+      <a class="btn line" href="https://www.linkedin.com/in/krish-makvana-a07864258/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn line" href="https://github.com/KrishMakvana" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band"><span>© 2027 Krish Makvana</span><a href="#home">Back to top</a></footer>
+
+<dialog id="viewer" aria-label="Screenshot"><button id="close">Close</button><img alt=""></dialog>
+<script src="script.js"></script>
+</body>
+</html>
